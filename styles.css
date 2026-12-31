@@ -523,3 +523,32 @@ footer {
 .scan-placeholder{width:130px;height:130px;border:3px dashed rgba(255,255,255,.75);border-radius:20px;margin:10px auto 24px;display:grid;place-items:center;font-size:76px}
 .demo-pill{display:inline-block;margin-top:12px;padding:7px 12px;border-radius:20px;background:#fff2b3;color:#4b3300;font-size:11px;font-weight:900;letter-spacing:.05em}
 @media(max-width:480px){.demo-page{padding-bottom:120px}.demo-page h1{font-size:26px}}
+
+/* Compact but persistent non-official prototype notice */
+.demo-strip {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 5px 8px;
+  min-height: 22px;
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: .045em;
+  text-align: center;
+  font-weight: 800;
+  background: #fff2b3;
+  color: #4b3300;
+  border-bottom: 1px solid #d5a900;
+}
+.demo-banner {
+  position: relative;
+  padding: 5px 8px;
+  min-height: 22px;
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: .045em;
+  background: #fff2b3 !important;
+  color: #4b3300 !important;
+  border-bottom: 1px solid #d5a900;
+}
