@@ -170,7 +170,7 @@ body {
   cursor: default;
 }
 
-.fake-qr {
+.gov-qr {
   width: 52px;
   height: 52px;
   display: grid;
@@ -181,7 +181,7 @@ body {
   box-shadow: 0 0 0 2px #0b2458;
 }
 
-.fake-qr i {
+.gov-qr i {
   display: block;
   background: #0b2458;
 }
@@ -240,9 +240,7 @@ footer {
   .action { min-height: 88px; padding: 12px; font-size: 15px; }
 }
 
-.demo-banner {
-  background: #0b2458 !important;
-  color: white !important;
+
 }
 
 .topbar {
