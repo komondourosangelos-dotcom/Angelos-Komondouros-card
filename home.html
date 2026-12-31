@@ -1,84 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="el">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gov.gr
-           Wallet</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09275f">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Wallet — Έγγραφα | DEMO</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="apple-touch-icon" href="icon.png">
 </head>
-
 <body class="wallet-home">
-
-    <main class="wallet-content">
-
-        <header class="wallet-brand">
-    <img src="icon2.png" class="wallet-logo" alt="Demo logo">
-</header>
-
-        <section class="welcome">
-            <span>Καλωσόρισες,</span>
-            <h1>ΑΓΓΕΛΟΣ ΚΟΜΟΝΔΟΥΡΟΣ</h1>
-        </section>
-
-        <!-- Identity demo card -->
-        <a href="index.html" class="wallet-card identity-card">
-
-            <div class="card-top">
-                <span>Δελτίο Ταυτότητας</span>
-            </div>
-
-            <div class="card-bottom">
-                <div class="card-info">
-                    <strong>AO O542363</strong>
-                    <span>Εκδόθηκε:  04/01/2026</span>
-                </div>
-
-                <div class="mini-photo">
-                    <img src="portrait.png" alt="Profile">
-                </div>
-            </div>
-
-        </a>
-
-        <!-- Driving licence placeholder -->
-        <div class="wallet-card licence-card">
-
-            <div class="card-top">
-                <span>Άδεια Οδήγησης</span>
-            </div>
-
-            <div class="card-bottom">
-                <div class="card-info">
-                    <strong>—</strong>
-                    <span>Δεν υπάρχουν στοιχεία</span>
-                </div>
-
-                <div class="empty-photo"></div>
-            </div>
-
+  <div class="demo-strip">ΠΡΟΣΟΜΟΙΩΣΗ • DEMO • ΜΗ ΕΠΙΣΗΜΟ ΕΓΓΡΑΦΟ</div>
+  <main class="wallet-content">
+    <header class="wallet-brand">
+      <img src="icon2.png" class="wallet-logo" alt="Λογότυπο επίδειξης">
+    </header>
+    <section class="welcome">
+      <span>Καλωσόρισες,</span>
+      <h1>ΑΓΓΕΛΟΣ ΚΟΜΟΝΔΟΥΡΟΣ</h1>
+    </section>
+    <a href="index.html" class="wallet-card identity-card">
+      <div class="card-top"><span>Δελτίο Ταυτότητας</span></div>
+      <div class="card-bottom">
+        <div class="card-info">
+          <strong>AO O542363</strong>
+          <span>Εκδόθηκε: 04/01/2026</span>
         </div>
-
-    </main>
-
-    <nav class="wallet-nav">
-
-        <div class="nav-item">
-            <span class="nav-icon">▣</span>
-            <span>Έγγραφα</span>
-        </div>
-
-        <div class="nav-item">
-            <span class="nav-icon">▦</span>
-            <span>Σάρωση</span>
-        </div>
-
-        <div class="nav-item">
-            <span class="nav-icon">⚙</span>
-            <span>Ρυθμίσεις</span>
-        </div>
-
-    </nav>
-
+        <div class="mini-photo"><img src="portrait.png" alt="Φωτογραφία προφίλ επίδειξης"></div>
+      </div>
+    </a>
+    <div class="wallet-card licence-card">
+      <div class="card-top"><span>Άδεια Οδήγησης</span></div>
+      <div class="card-bottom">
+        <div class="card-info"><strong>—</strong><span>Δεν υπάρχουν στοιχεία</span></div>
+        <div class="empty-photo" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+  <nav class="wallet-nav" aria-label="Κύρια πλοήγηση">
+    <a class="nav-item active" href="home.html" aria-current="page"><span class="nav-icon">▣</span><span>Έγγραφα</span></a>
+    <a class="nav-item" href="scan.html"><span class="nav-icon">▦</span><span>Σάρωση</span></a>
+    <a class="nav-item" href="settings.html"><span class="nav-icon">⚙</span><span>Ρυθμίσεις</span></a>
+  </nav>
 </body>
 </html>
