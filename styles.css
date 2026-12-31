@@ -503,3 +503,23 @@ footer {
         transparent 100%
     );
 }
+
+/* Demo-only utility pages */
+.demo-strip{position:sticky;top:0;z-index:1000;background:#fff2b3;color:#4b3300;text-align:center;padding:11px 8px;font-size:12px;font-weight:900;letter-spacing:.06em;border-bottom:2px solid #d5a900}
+.wallet-home{display:block;background:#12316e;color:#fff}
+.wallet-nav{z-index:100;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.nav-item{text-decoration:none;opacity:.82}
+.nav-item.active{opacity:1;font-weight:800}
+.demo-page{padding-top:28px;line-height:1.55}
+.demo-page h1{font-size:30px;margin:26px 0 12px}
+.back-link{color:#fff;text-decoration:none;font-weight:700}
+.demo-note{opacity:.85}
+.settings-group{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:18px;margin:18px 0}
+.settings-group h2{font-size:18px;margin:0 0 12px}
+.setting-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;border-top:1px solid rgba(255,255,255,.2)}
+.setting-row select{padding:8px;border-radius:8px}
+.setting-row input{width:20px;height:20px}
+.scan-demo{text-align:center;padding:30px 20px}
+.scan-placeholder{width:130px;height:130px;border:3px dashed rgba(255,255,255,.75);border-radius:20px;margin:10px auto 24px;display:grid;place-items:center;font-size:76px}
+.demo-pill{display:inline-block;margin-top:12px;padding:7px 12px;border-radius:20px;background:#fff2b3;color:#4b3300;font-size:11px;font-weight:900;letter-spacing:.05em}
+@media(max-width:480px){.demo-page{padding-bottom:120px}.demo-page h1{font-size:26px}}
